@@ -1,4 +1,12 @@
-# The Ploopy Classic 2 Trackball
+# The Left-Handed Ploopy Classic 2 Trackball
+
+> [!IMPORTANT]
+> This is an **unofficial community** fork with the goal of creating a left-handed version of the Ploopy Classic 2 Trackball.
+>
+> A WORKING RELEASE IS NOT AVAILABLE YET!
+>
+> Please refer to [the open issues](https://github.com/elainajones-upstreams/classic-2-trackball-lefty/issues) for project status.
+> Once a working build is complete, it will be available under [the releases section](https://github.com/elainajones-upstreams/classic-2-trackball-lefty/releases)
 
 ![The Ploopy Classic 2](classic2.jpg)
 
