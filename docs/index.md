@@ -1,12 +1,10 @@
 # Home
 
-So, you want to build a Ploopy Classic 2 Trackball, eh? Or, maybe you want to replace some broken parts. Maybe you want to reprogram it. Or maybe you just want to know how it all works. No matter the motivation, this is the place to learn.
+This is an unofficial community project adapting the Classic 2 Trackball for left-handed use. A working left-handed release is not available yet. See the [project issues](https://github.com/elainajones-upstreams/classic-2-trackball-lefty/issues) for progress.
 
-**Bought a kit and itching to get it built?** --> Get started by going to the [assembly instructions](assembly-instructions.md).
+Thanks to [Ploopy Corporation](https://github.com/ploopyco/classic-2-trackball) for the original Classic 2 design and documentation. Ploopy does not develop or support this fork.
 
-**Looking to purchase a kit with everything you need to build your own Ploopy Classic 2 Trackball?** --> [Check out the Ploopy store](https://ploopy.co/product-category/classic-2).
-
-**Building a Ploopy Classic 2 Trackball from scratch?** --> Get started by going to [Appendix A: Printed circuit boards](appendices/pcbs.md).
+The [assembly instructions](assembly-instructions.md) and appendices document the original Classic 2 and are retained for reference. They do not describe a verified left-handed build. If you bought an official Ploopy kit, follow [Ploopy's official instructions](https://ploopyco.github.io/classic-2-trackball/).
 
 ---
 

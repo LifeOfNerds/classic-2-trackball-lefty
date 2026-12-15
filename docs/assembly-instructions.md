@@ -1,4 +1,6 @@
-# Ploopy Kit Assembly Instructions
+# Original Ploopy Classic 2 Kit Assembly Instructions
+
+These instructions and photos are retained from the original Ploopy Classic 2 documentation. They apply to the official right-handed kit, not to a verified left-handed build. See the [project overview](index.md) for the community fork’s status.
 
 ## BEFORE YOU DO ANYTHING, READ THIS FIRST.
 
