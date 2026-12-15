@@ -1,5 +1,4 @@
-site_name: Ploopy Classic 2 Trackball
-site_url: https://ploopyco.github.io/classic-2-trackball
+site_name: Left-Handed Classic 2 Trackball (Community Fork)
 theme: material
 nav:
   - 'index.md'
